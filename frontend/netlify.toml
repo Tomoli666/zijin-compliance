@@ -1,0 +1,9 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# 单页应用路由回退：/library、/keywords 等前端路由直接访问时都交给 index.html
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
