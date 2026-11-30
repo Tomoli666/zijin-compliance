@@ -1,0 +1,19 @@
+{
+  "name": "zijin-compliance-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "三亚紫金矿业跨境合规文本采集与展示平台 - Node.js + Express + MySQL 后端",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "seed": "node src/scripts/seed.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mysql2": "^3.11.0"
+  }
+}

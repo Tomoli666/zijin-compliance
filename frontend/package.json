@@ -1,0 +1,23 @@
+{
+  "name": "zijin-compliance-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "三亚紫金矿业跨境合规文本采集与展示平台 - React 前端",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "echarts": "^5.5.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.26.2"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.8"
+  }
+}
