@@ -99,7 +99,7 @@ npm run build    # 产物输出到 frontend/dist
 
 | 项目 | 地址 |
 | --- | --- |
-| GitHub 仓库 | （待填写） |
+| GitHub 仓库 | https://github.com/Tomoli666/zijin-compliance |
 | 前端线上地址 | （待填写，如 Vercel / Netlify / 静态托管） |
 | 后端接口地址 | （待填写，如 Render / Railway / 云服务器） |
 
