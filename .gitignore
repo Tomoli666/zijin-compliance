@@ -20,3 +20,5 @@ Thumbs.db
 
 # Local Netlify folder
 .netlify
+
+docs/_preview.pdf
