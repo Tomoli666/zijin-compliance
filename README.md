@@ -100,10 +100,12 @@ npm run build    # 产物输出到 frontend/dist
 | 项目 | 地址 |
 | --- | --- |
 | GitHub 仓库 | https://github.com/Tomoli666/zijin-compliance |
-| 前端线上地址 | （待填写，如 Vercel / Netlify / 静态托管） |
-| 后端接口地址 | （待填写，如 Render / Railway / 云服务器） |
+| 前端线上地址 | https://zijin-compliance.netlify.app |
+| 后端接口地址 | https://zijin-compliance-api.netlify.app/api |
+| 后端健康检查 | https://zijin-compliance-api.netlify.app/api/health |
 
-> 前端线上环境如与后端不同源，在 `frontend/.env` 中设置 `VITE_API_BASE=后端接口地址`；后端 `.env` 的 `CORS_ORIGIN` 填写前端线上域名。
+> 技术栈实际落地：前端静态站点 + 后端 Node 云函数均托管在 Netlify，数据库使用 TiDB Cloud Serverless（MySQL 兼容，东京节点，TLS 加密连接）。
+> 前端线上环境与后端不同源，接口基址由 `frontend/.env.production` 的 `VITE_API_BASE` 指定；后端通过环境变量 `DB_*` 连接云数据库，`CORS_ORIGIN=*`。
 
 ## 五、核心数据
 

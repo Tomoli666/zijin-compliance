@@ -13,8 +13,8 @@ TPL = BASE / '实验报告-动态网站开发技术 .docx'
 OUT = BASE / 'docs' / '实验报告-动态网站开发技术-刘旭.docx'
 SHOT = Path(r'C:\Users\HP\AppData\Local\Doubao\User Data\Default\.doubao\agent_mode\workspace\.sessions\38455848855697410\agents\m_0cweaW4ZPsa\shots\home_top.png')
 
-FRONT_URL = 'http://127.0.0.1:5173'
-API_BASE = 'http://127.0.0.1:3001/api'
+FRONT_URL = 'https://zijin-compliance.netlify.app'
+API_BASE = 'https://zijin-compliance-api.netlify.app/api'
 
 shutil.copyfile(TPL, OUT)
 doc = Document(str(OUT))
@@ -77,7 +77,7 @@ set_para_text(p, '将上学期基于 Vue 3 的静态展示项目重构为 React 
 
 # 项目 url
 p = find_para('e.g：https://thesis.example.com/')
-set_para_text(p, FRONT_URL + '（本地联调地址，线上部署后替换为公网地址）')
+set_para_text(p, FRONT_URL + '（线上公网地址，可直接访问）')
 
 # 前端页面：插入截图
 p = find_para('要求贴运行成功页面截图即可，截图主页面就可以。')
@@ -90,7 +90,7 @@ p._p.addnext(pic_p._p)
 
 # 后端接口基址
 p = find_para('后端接口基址：e.g：https://thesis.example.com/api')
-set_para_text(p, '后端接口基址：' + API_BASE + '（本地联调地址，线上部署后替换为公网地址）')
+set_para_text(p, '后端接口基址：' + API_BASE + '（线上公网地址，可直接访问）')
 
 # 后端接口列表
 endpoint_specs = [
