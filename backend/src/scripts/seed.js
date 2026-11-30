@@ -17,6 +17,10 @@ const dbConfig = {
   password: process.env.DB_PASSWORD || '',
   multipleStatements: true,
   charset: 'utf8mb4',
+  // 云数据库（TiDB Cloud 等）要求 TLS 加密连接
+  ...(process.env.DB_SSL === 'true'
+    ? { ssl: { minVersion: 'TLSv1.2', rejectUnauthorized: true } }
+    : {}),
 }
 
 async function main() {

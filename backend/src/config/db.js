@@ -14,6 +14,10 @@ export const pool = mysql.createPool({
   charset: 'utf8mb4',
   // 让返回的 JSON 字段保持字符串，避免日期被自动格式改写
   dateStrings: true,
+  // 云数据库（TiDB Cloud 等）要求 TLS 加密连接，本地 MySQL 不需要，用环境变量控制
+  ...(process.env.DB_SSL === 'true'
+    ? { ssl: { minVersion: 'TLSv1.2', rejectUnauthorized: true } }
+    : {}),
 })
 
 // 启动时做一次连通性检测，便于在日志里快速发现数据库未启动等问题

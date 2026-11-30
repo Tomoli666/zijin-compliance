@@ -8,6 +8,7 @@ USE zijin_compliance;
 
 -- 合规文本主表
 DROP TABLE IF EXISTS document_keywords;
+DROP TABLE IF EXISTS keywords;
 DROP TABLE IF EXISTS documents;
 
 CREATE TABLE documents (
